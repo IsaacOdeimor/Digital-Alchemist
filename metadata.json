@@ -1,0 +1,5 @@
+{
+  "name": "StoryScroll Portfolio",
+  "description": "A high-performance storytelling portfolio using React, Three.js, and GSAP ScrollTrigger.",
+  "requestFramePermissions": []
+}
